@@ -49,7 +49,7 @@ Create a .env file
 
 ```env
 PORT=3000
-JWT_SECRET=your_secret_key
+JWT_SECRET=finance_tracker_secret
 DB_FILE=finance.db
 ```
 
